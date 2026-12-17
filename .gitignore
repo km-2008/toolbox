@@ -1,0 +1,25 @@
+# build output
+bin/
+obj/
+build/
+dist/
+node_modules/
+__pycache__/
+*.pyc
+
+# local / secrets
+.env
+*.local.*
+*.key
+*.pem
+*.pfx
+*.crt
+secrets/
+config.local.json
+
+# editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
